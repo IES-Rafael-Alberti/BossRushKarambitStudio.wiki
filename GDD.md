@@ -1,1 +1,12 @@
-Welcome to the BossRushKarambitStudio wiki!
+# Los Giros
+
+**Personaje principal: John Colt**
+
+## Pilares del Diseño:
+
+
+## Genero / Historia / Resumen de mecánicas:
+
+## Características:
+
+## Controles:
