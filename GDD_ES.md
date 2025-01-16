@@ -5,8 +5,14 @@
 ## Pilares del Diseño:
 
 
-## Genero / Historia / Resumen de mecánicas:
+## Genero / Historia :
+
+
+## Resumen de mecánicas:
+
 
 ## Características:
 
+
 ## Controles:
+Los controles serán básicos 
